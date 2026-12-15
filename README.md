@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/horizon.svg" alt="Sourodip Roy" width="100%" />
+  <img src="./assets/horizon1.svg" alt="Sourodip Roy" width="100%" />
 </div>
 
 <br/>
