@@ -1,118 +1,131 @@
-<!-- PROFILE HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:38bdf8&height=220&section=header&text=Sourodip%20Roy&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder%20%7C%20Founder%20of%20PostPipe&descAlignY=60" />
+  <img src="./assets/horizon.svg" alt="Sourodip Roy" width="100%" />
 </div>
 
----
-
-
-<h3 align="center">🚀 Building AI-powered products, developer tools & scalable systems</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;AI+Builder+%26+LLM+Enthusiast;Creator+of+PostPipe;Turning+Ideas+Into+Products" alt="Typing SVG" />
-</p>
-
----
-
-<!-- SNAKE ANIMATION -->
-## 📈 Contribution Activity
+<br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sourodip-1&theme=tokyo-night&hide_border=true&radius=16&area=true" width="95%" />
+  <a href="https://postpipe.in"><img src="https://img.shields.io/badge/PostPipe-050508?style=for-the-badge&logo=vercel&logoColor=c084fc" /></a>
+  <a href="https://kiloui.dev"><img src="https://img.shields.io/badge/KiloUI-050508?style=for-the-badge&logo=framer&logoColor=c084fc" /></a>
+  <a href="https://splice.postpipe.in"><img src="https://img.shields.io/badge/Splice-050508?style=for-the-badge&logo=cloudflareworkers&logoColor=c084fc" /></a>
+  <a href="https://x.com/PostPipe1"><img src="https://img.shields.io/badge/X-050508?style=for-the-badge&logo=x&logoColor=e4e4e7" /></a>
+  <a href="https://www.linkedin.com/in/xi-a-sourodip-roy-89560934b"><img src="https://img.shields.io/badge/LinkedIn-050508?style=for-the-badge&logo=linkedin&logoColor=e4e4e7" /></a>
+  <a href="https://discord.com/users/904744531717677116"><img src="https://img.shields.io/badge/Discord-050508?style=for-the-badge&logo=discord&logoColor=e4e4e7" /></a>
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<h3>
+  <img src="https://api.iconify.design/lucide/layers.svg?color=%23a855f7" width="16" height="16" /> &nbsp;Products
+</h3>
 
-<img align="right" alt="Coding" width="250" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" />
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide/database.svg?color=%23c084fc" width="15" height="15" /> &nbsp;<strong><a href="https://postpipe.in">PostPipe</a></strong>
+      </p>
+      <p>Backendless form ingestion and cross-database routing. Connect forms directly to MongoDB Atlas or PostgreSQL with zero server boilerplate.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide/component.svg?color=%23c084fc" width="15" height="15" /> &nbsp;<strong><a href="https://kiloui.dev">KiloUI</a></strong>
+      </p>
+      <p>Minimalist, motion-driven Next.js component library and design system built for clean typography, fast integration, and modern interfaces.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <p>
+        <img src="https://api.iconify.design/lucide/workflow.svg?color=%23c084fc" width="15" height="15" /> &nbsp;<strong><a href="https://splice.postpipe.in">Splice</a></strong>
+      </p>
+      <p>MCP registry and lightweight code-mode runtime under the PostPipe ecosystem for orchestrating developer tools and APIs at the edge.</p>
+    </td>
+  </tr>
+</table>
 
-- 🔥 Founder of **PostPipe** — backendless form handling platform  
-- 🤖 Building AI-powered SaaS products, automation tools & developer infra  
-- 🧠 Passionate about LLM workflows, scalable systems & cloud tech  
-- 🎨 Love clean UI/UX, motion design & visual storytelling  
-- 🇮🇳 Based in India  
+<br/>
 
-<br><br><br><br><br><br>
+<h3>
+  <img src="https://api.iconify.design/lucide/terminal.svg?color=%23a855f7" width="16" height="16" /> &nbsp;Overview
+</h3>
 
----
+<table>
+  <tr>
+    <td width="60%" valign="top">
+      <br/>
+      <ul>
+        <li><strong>Creator</strong> of PostPipe, KiloUI, and Splice</li>
+        <li><strong>Focus</strong> on developer infrastructure, LLM workflows, computer vision, and cloud/edge systems</li>
+        <li><strong>Design</strong> driven by minimal UI, shaders, motion, and clean typography</li>
+        <li><strong>Location</strong> India</li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=sourodip-1&background=050508&border=1f1f24&stroke=1f1f24&ring=a855f7&fire=c084fc&currStreakNum=f4f4f5&sideNums=f4f4f5&currStreakLabel=c084fc&sideLabels=71717a&dates=52525b&border_radius=12" width="100%" />
+    </td>
+  </tr>
+</table>
 
-## ⚡ Tech Stack
+<br/>
 
-### 💻 Development
+<h3>
+  <img src="https://api.iconify.design/lucide/cpu.svg?color=%23a855f7" width="16" height="16" /> &nbsp;Stack
+</h3>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,javascript,nextjs,react,nodejs,express,fastapi,mongodb,postgres,mysql,sqlite&theme=dark" />
-</p>
+<table>
+  <tr>
+    <td width="22%"><strong>Engineering</strong></td>
+    <td width="78%">
+      <img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,nextjs,react,nodejs,express,fastapi&theme=dark&perline=10" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite&theme=dark&perline=10" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>AI &amp; Vision</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/PyTorch-050508?style=for-the-badge&logo=pytorch&logoColor=c084fc" />
+      <img src="https://img.shields.io/badge/RoboFlow-050508?style=for-the-badge&logo=roboflow&logoColor=c084fc" />
+      <img src="https://img.shields.io/badge/YOLO-050508?style=for-the-badge&logo=yolo&logoColor=c084fc" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Creative</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Photoshop-050508?style=for-the-badge&logo=adobephotoshop&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/Illustrator-050508?style=for-the-badge&logo=adobeillustrator&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/After_Effects-050508?style=for-the-badge&logo=adobeaftereffects&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/Premiere_Pro-050508?style=for-the-badge&logo=adobepremierepro&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/Photopea-050508?style=for-the-badge&logo=photopea&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/Lottie-050508?style=for-the-badge&logo=lottiefiles&logoColor=a1a1aa" />
+      <img src="https://img.shields.io/badge/SVGator-050508?style=for-the-badge&logo=svg&logoColor=a1a1aa" />
+    </td>
+  </tr>
+</table>
 
-### 🤖 AI / ML / Computer Vision
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/RoboFlow-6706CE?style=for-the-badge&logo=roboflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/YOLO-111827?style=for-the-badge&logo=yolo&logoColor=white" />
-</p>
-
-### 🎨 Creative Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/Photopea-18A497?style=for-the-badge&logo=photopea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white" />
-  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lottie-00DDB3?style=for-the-badge&logo=lottiefiles&logoColor=white" />
-  <img src="https://img.shields.io/badge/SVGator-FF6B35?style=for-the-badge&logo=svg&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Analytics
+<h3>
+  <img src="https://api.iconify.design/lucide/activity.svg?color=%23a855f7" width="16" height="16" /> &nbsp;Activity
+</h3>
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sourodip-1&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourodip-1&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sourodip-1&bg_color=050508&color=71717a&line=a855f7&point=e879f9&area=true&area_color=3b0764&hide_border=false&border_radius=12" width="100%" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sourodip-1&theme=tokyonight&hide_border=true&border_radius=15" />
-</p>
-
----
-
-## 🌟 Featured Project
+<br/>
 
 <div align="center">
-
-### 🚀 PostPipe
-
-**Backendless form submission for modern developers**
-
-Connect forms directly to MongoDB Atlas / PostgreSQL with zero backend setup.  
-Simple • Fast • Scalable
-
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=sourodip-1&show_icons=true&bg_color=050508&title_color=f4f4f5&icon_color=c084fc&text_color=a1a1aa&border_color=1f1f24&border_radius=12" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourodip-1&layout=compact&bg_color=050508&title_color=f4f4f5&text_color=a1a1aa&border_color=1f1f24&border_radius=12" />
 </div>
 
----
+<br/>
 
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://x.com/PostPipe1">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/xi-a-sourodip-roy-89560934b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/904744531717677116">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  <a href="https://www.buymeacoffee.com/sourodip" target="_blank">
-  <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" 
-       alt="Buy Me a Coffee" 
-       style="height: 41px !important;width: 174px !important;">
-</a>
-</p>
+<div align="center">
+  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME"><img src="https://img.shields.io/badge/Instagram-050508?style=for-the-badge&logo=instagram&logoColor=a1a1aa" /></a>
+  <a href="https://www.buymeacoffee.com/sourodip" target="_blank"><img src="https://img.shields.io/badge/Buy_Me_A_Coffee-050508?style=for-the-badge&logo=buymeacoffee&logoColor=c084fc" /></a>
+</div>
